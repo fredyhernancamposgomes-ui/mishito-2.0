@@ -1,0 +1,35 @@
+{
+  "order": ["taladro", "horno", "cofre"],
+  "machines": {
+    "taladro": {
+      "name": "Taladro",
+      "short": "Taladro",
+      "color": "#8a6a4a",
+      "cost": { "madera": 4, "piedra": 4 },
+      "hp": 50,
+      "rate": 2.0,
+      "cap": 12,
+      "output": { "item": "mineral", "amount": 1 }
+    },
+    "horno": {
+      "name": "Horno",
+      "short": "Horno",
+      "color": "#a8754a",
+      "cost": { "piedra": 8, "madera": 2 },
+      "hp": 70,
+      "rate": 3.0,
+      "cap": 12,
+      "input": { "mineral": 3 },
+      "output": { "item": "lingote", "amount": 1 }
+    },
+    "cofre": {
+      "name": "Cofre",
+      "short": "Cofre",
+      "color": "#b08a4a",
+      "cost": { "madera": 6 },
+      "hp": 40,
+      "cap": 30,
+      "storage": true
+    }
+  }
+}

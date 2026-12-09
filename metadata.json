@@ -1,0 +1,6 @@
+{
+  "name": "Taller Salvaje",
+  "description": "Vertical slice 2D top-down cozy con mundo procedural por biomas, recolección, crafteo, automatización a 10 Hz, mina abandonada y oleadas nocturnas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

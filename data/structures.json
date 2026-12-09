@@ -1,0 +1,55 @@
+{
+  "structures": [
+    {
+      "id": "mina_abandonada",
+      "name": "Mina abandonada",
+      "biomes": ["meadow", "forest", "highland"],
+      "min_ring": 1,
+      "max_ring": 3,
+      "min_height": 0,
+      "max_height": 3,
+      "chance": 0.22,
+      "footprint": 96,
+      "template": "mina"
+    },
+    {
+      "id": "ruina_antigua",
+      "name": "Ruinas antiguas",
+      "biomes": ["meadow", "forest", "autumn", "cherry"],
+      "min_ring": 1,
+      "max_ring": 4,
+      "min_height": 0,
+      "max_height": 1,
+      "chance": 0.18,
+      "footprint": 72,
+      "template": "ruina"
+    }
+  ],
+  "guaranteed": [
+    { "id": "mina_abandonada" },
+    { "id": "ruina_antigua" }
+  ],
+  "templates": {
+    "mina": [
+      "#########",
+      "#.......#",
+      "#..###..#",
+      "#..###..#",
+      "#.......#",
+      "####E####"
+    ],
+    "ruina": [
+      "  #   #  ",
+      " #.....# ",
+      "#.......#",
+      " #.....E ",
+      "  #   #  "
+    ]
+  },
+  "legend": {
+    "#": "wall",
+    ".": "floor",
+    "E": "entrance",
+    "-": "floor"
+  }
+}

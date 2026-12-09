@@ -1,0 +1,517 @@
+[
+  {
+    "id": "tablones",
+    "out": "tablones",
+    "amount": 4,
+    "cost": { "madera": 1 },
+    "group": "basicos"
+  },
+  {
+    "id": "palos",
+    "out": "palos",
+    "amount": 4,
+    "cost": { "tablones": 2 },
+    "group": "basicos"
+  },
+  {
+    "id": "cuerda",
+    "out": "cuerda",
+    "amount": 2,
+    "cost": { "fibra": 2 },
+    "group": "basicos"
+  },
+  {
+    "id": "cuero",
+    "out": "cuero",
+    "amount": 2,
+    "cost": { "fibra": 4 },
+    "group": "basicos"
+  },
+  {
+    "id": "semilla_trigo",
+    "out": "semilla_trigo",
+    "amount": 3,
+    "cost": { "trigo": 1 },
+    "group": "basicos"
+  },
+  {
+    "id": "semilla_silvestre",
+    "out": "semilla_trigo",
+    "amount": 2,
+    "cost": { "fibra": 2 },
+    "group": "basicos"
+  },
+  {
+    "id": "combustible_carbon",
+    "out": "combustible",
+    "amount": 2,
+    "cost": { "madera": 3 },
+    "group": "basicos"
+  },
+  {
+    "id": "placa_acero",
+    "out": "placa_acero",
+    "amount": 2,
+    "cost": { "lingote": 2, "combustible": 1 },
+    "group": "basicos",
+    "requiresBench": true
+  },
+  {
+    "id": "engranaje_manual",
+    "out": "engranaje",
+    "amount": 2,
+    "cost": { "lingote": 2, "piedra": 2 },
+    "group": "basicos",
+    "requiresBench": true
+  },
+  {
+    "id": "hacha_madera",
+    "out": "hacha_madera",
+    "amount": 1,
+    "cost": { "tablones": 3, "palos": 2 },
+    "group": "herramientas"
+  },
+  {
+    "id": "pico_madera",
+    "out": "pico_madera",
+    "amount": 1,
+    "cost": { "tablones": 3, "palos": 2 },
+    "group": "herramientas"
+  },
+  {
+    "id": "azada_madera",
+    "out": "azada_madera",
+    "amount": 1,
+    "cost": { "tablones": 2, "palos": 2 },
+    "group": "herramientas"
+  },
+  {
+    "id": "espada_madera",
+    "out": "espada_madera",
+    "amount": 1,
+    "cost": { "tablones": 2, "palos": 1 },
+    "group": "herramientas"
+  },
+  {
+    "id": "hacha_piedra",
+    "out": "hacha_piedra",
+    "amount": 1,
+    "cost": { "madera": 2, "piedra": 2, "fibra": 1 },
+    "group": "herramientas"
+  },
+  {
+    "id": "pico_piedra",
+    "out": "pico_piedra",
+    "amount": 1,
+    "cost": { "palos": 2, "piedra": 3 },
+    "group": "herramientas"
+  },
+  {
+    "id": "azada_piedra",
+    "out": "azada_piedra",
+    "amount": 1,
+    "cost": { "palos": 2, "piedra": 2, "cuerda": 1 },
+    "group": "herramientas"
+  },
+  {
+    "id": "espada_piedra",
+    "out": "espada_piedra",
+    "amount": 1,
+    "cost": { "palos": 1, "piedra": 3, "cuerda": 1 },
+    "group": "herramientas"
+  },
+  {
+    "id": "pala_piedra",
+    "out": "pala_piedra",
+    "amount": 1,
+    "cost": { "palos": 2, "piedra": 2 },
+    "group": "herramientas"
+  },
+  {
+    "id": "hacha_lingote",
+    "out": "hacha_lingote",
+    "amount": 1,
+    "cost": { "palos": 2, "lingote": 2 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "pico_lingote",
+    "out": "pico_lingote",
+    "amount": 1,
+    "cost": { "palos": 2, "lingote": 3 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "azada_lingote",
+    "out": "azada_lingote",
+    "amount": 1,
+    "cost": { "palos": 2, "lingote": 2 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "espada_lingote",
+    "out": "espada_lingote",
+    "amount": 1,
+    "cost": { "palos": 2, "lingote": 3 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "hacha_cristal",
+    "out": "hacha_cristal",
+    "amount": 1,
+    "cost": { "palos": 3, "lingote": 2, "cristal": 3 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "pico_cristal",
+    "out": "pico_cristal",
+    "amount": 1,
+    "cost": { "palos": 3, "lingote": 2, "cristal": 4 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "espada_cristal",
+    "out": "espada_cristal",
+    "amount": 1,
+    "cost": { "palos": 2, "lingote": 3, "cristal": 4 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "canon_mano",
+    "out": "canon_mano",
+    "amount": 1,
+    "cost": { "lingote": 4, "engranaje": 3, "combustible": 2 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "armadura_cuero",
+    "out": "armadura_cuero",
+    "amount": 1,
+    "cost": { "cuero": 4, "cuerda": 2 },
+    "group": "armaduras"
+  },
+  {
+    "id": "casco_banana",
+    "out": "casco_banana",
+    "amount": 1,
+    "cost": { "lingote": 4, "tablones": 4, "cuerda": 2 },
+    "group": "armaduras"
+  },
+  {
+    "id": "armadura_hierro",
+    "out": "armadura_hierro",
+    "amount": 1,
+    "cost": { "lingote": 5, "cuero": 2 },
+    "group": "armaduras",
+    "requiresBench": true
+  },
+  {
+    "id": "armadura_cristal",
+    "out": "armadura_cristal",
+    "amount": 1,
+    "cost": { "cristal": 5, "lingote": 4, "cuero": 2 },
+    "group": "armaduras",
+    "requiresBench": true
+  },
+  {
+    "id": "armadura_blindada",
+    "out": "armadura_blindada",
+    "amount": 1,
+    "cost": { "placa_acero": 5, "engranaje": 3, "lingote": 4 },
+    "group": "armaduras",
+    "requiresBench": true
+  },
+  {
+    "id": "harina_manual",
+    "out": "harina",
+    "amount": 2,
+    "cost": { "trigo": 2 },
+    "group": "comida"
+  },
+  {
+    "id": "pan_artesanal",
+    "out": "pan",
+    "amount": 2,
+    "cost": { "harina": 2, "madera": 1 },
+    "group": "comida"
+  },
+  {
+    "id": "brote_vivero",
+    "out": "brote",
+    "amount": 3,
+    "cost": { "madera": 1, "fibra": 2 },
+    "group": "comida"
+  },
+  {
+    "id": "antorcha",
+    "out": "antorcha",
+    "amount": 2,
+    "cost": { "palos": 2, "fibra": 2 },
+    "group": "comida"
+  },
+  {
+    "id": "linterna",
+    "out": "linterna",
+    "amount": 1,
+    "cost": { "tablones": 2, "cuerda": 1, "cristal": 2 },
+    "group": "comida",
+    "requiresBench": true
+  },
+  {
+    "id": "arcilla_manual",
+    "out": "arcilla",
+    "amount": 3,
+    "cost": { "piedra": 2, "fibra": 1 },
+    "group": "basicos"
+  },
+  {
+    "id": "ladrillo",
+    "out": "ladrillo",
+    "amount": 3,
+    "cost": { "arcilla": 2, "combustible": 1 },
+    "group": "basicos"
+  },
+  {
+    "id": "vidrio",
+    "out": "vidrio",
+    "amount": 2,
+    "cost": { "piedra": 2, "combustible": 1 },
+    "group": "basicos"
+  },
+  {
+    "id": "tela",
+    "out": "tela",
+    "amount": 2,
+    "cost": { "fibra": 3, "cuerda": 1 },
+    "group": "basicos"
+  },
+  {
+    "id": "lingote_cobre",
+    "out": "lingote_cobre",
+    "amount": 2,
+    "cost": { "cobre": 2, "combustible": 1 },
+    "group": "basicos"
+  },
+  {
+    "id": "lingote_bronce",
+    "out": "lingote_bronce",
+    "amount": 2,
+    "cost": { "lingote_cobre": 2, "lingote": 1 },
+    "group": "basicos",
+    "requiresBench": true
+  },
+  {
+    "id": "lingote_oro",
+    "out": "lingote_oro",
+    "amount": 2,
+    "cost": { "oro": 2, "combustible": 1 },
+    "group": "basicos",
+    "requiresBench": true
+  },
+  {
+    "id": "esencia_floral",
+    "out": "esencia_floral",
+    "amount": 2,
+    "cost": { "petalos": 2, "miel": 1 },
+    "group": "alquimia"
+  },
+  {
+    "id": "polvo_cristal",
+    "out": "polvo_cristal",
+    "amount": 2,
+    "cost": { "cristal": 1, "esencia_floral": 1 },
+    "group": "alquimia"
+  },
+  {
+    "id": "hacha_bronce",
+    "out": "hacha_bronce",
+    "amount": 1,
+    "cost": { "palos": 2, "lingote_bronce": 2 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "pico_bronce",
+    "out": "pico_bronce",
+    "amount": 1,
+    "cost": { "palos": 2, "lingote_bronce": 3 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "espada_bronce",
+    "out": "espada_bronce",
+    "amount": 1,
+    "cost": { "palos": 1, "lingote_bronce": 2, "cuero": 1 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "espada_obsidiana",
+    "out": "espada_obsidiana",
+    "amount": 1,
+    "cost": { "palos": 2, "obsidiana": 3, "lingote_oro": 2 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "armadura_bronce",
+    "out": "armadura_bronce",
+    "amount": 1,
+    "cost": { "lingote_bronce": 4, "cuero": 2 },
+    "group": "armaduras",
+    "requiresBench": true
+  },
+  {
+    "id": "armadura_oro",
+    "out": "armadura_oro",
+    "amount": 1,
+    "cost": { "lingote_oro": 4, "tela": 2, "cuero": 2 },
+    "group": "armaduras",
+    "requiresBench": true
+  },
+  {
+    "id": "queso",
+    "out": "queso",
+    "amount": 2,
+    "cost": { "leche": 2 },
+    "group": "comida"
+  },
+  {
+    "id": "jugo_bayas",
+    "out": "jugo_bayas",
+    "amount": 2,
+    "cost": { "bayas": 3, "miel": 1 },
+    "group": "comida"
+  },
+  {
+    "id": "sopa_hongos",
+    "out": "sopa_hongos",
+    "amount": 2,
+    "cost": { "hongo": 2, "trigo": 1, "madera": 1 },
+    "group": "comida"
+  },
+  {
+    "id": "pastel_miel",
+    "out": "pastel_miel",
+    "amount": 2,
+    "cost": { "harina": 2, "miel": 2, "bayas": 2 },
+    "group": "comida"
+  },
+  {
+    "id": "pescado_asado_pan",
+    "out": "pan",
+    "amount": 2,
+    "cost": { "pescado": 2, "madera": 1 },
+    "group": "comida"
+  },
+  {
+    "id": "pocion_vida",
+    "out": "pocion_vida",
+    "amount": 2,
+    "cost": { "vidrio": 1, "esencia_floral": 1, "bayas": 2 },
+    "group": "alquimia"
+  },
+  {
+    "id": "elixir_velocidad",
+    "out": "elixir_velocidad",
+    "amount": 2,
+    "cost": { "vidrio": 1, "miel": 1, "polvo_cristal": 1 },
+    "group": "alquimia",
+    "requiresApothecary": true
+  },
+  {
+    "id": "tonico_fuerza",
+    "out": "tonico_fuerza",
+    "amount": 2,
+    "cost": { "vidrio": 1, "hongo": 2, "polvo_cristal": 1 },
+    "group": "alquimia",
+    "requiresApothecary": true
+  },
+  {
+    "id": "martillo_constructor",
+    "out": "martillo_constructor",
+    "amount": 1,
+    "cost": { "palos": 2, "piedra": 3, "cuerda": 1 },
+    "group": "herramientas"
+  },
+  {
+    "id": "llave_inglesa",
+    "out": "llave_inglesa",
+    "amount": 1,
+    "cost": { "lingote": 3, "palos": 1, "cuerda": 1 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "ballesta",
+    "out": "ballesta",
+    "amount": 1,
+    "cost": { "tablones": 3, "cuerda": 3, "lingote_bronce": 2 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "mosquete_chispa",
+    "out": "mosquete_chispa",
+    "amount": 1,
+    "cost": { "tablones": 2, "lingote": 4, "engranaje": 2, "cristal": 2 },
+    "group": "herramientas",
+    "requiresBench": true
+  },
+  {
+    "id": "polvora",
+    "out": "polvora",
+    "amount": 3,
+    "cost": { "combustible": 2, "mineral": 1 },
+    "group": "basicos"
+  },
+  {
+    "id": "municion_tanque",
+    "out": "municion_tanque",
+    "amount": 4,
+    "cost": { "lingote": 2, "polvora": 2 },
+    "group": "basicos",
+    "requiresBench": true
+  },
+  {
+    "id": "orugas",
+    "out": "orugas",
+    "amount": 1,
+    "cost": { "placa_acero": 2, "engranaje": 2, "cuerda": 2 },
+    "group": "basicos",
+    "requiresBench": true
+  },
+  {
+    "id": "chasis_tanque",
+    "out": "chasis_tanque",
+    "amount": 1,
+    "cost": { "placa_acero": 4, "ladrillo": 2 },
+    "group": "basicos",
+    "requiresBench": true
+  },
+  {
+    "id": "motor_vapor",
+    "out": "motor_vapor",
+    "amount": 1,
+    "cost": { "engranaje": 4, "lingote_bronce": 2, "combustible": 3 },
+    "group": "basicos",
+    "requiresBench": true
+  },
+  {
+    "id": "torreta_canon",
+    "out": "torreta_canon",
+    "amount": 1,
+    "cost": { "placa_acero": 3, "polvora": 2, "cristal": 1 },
+    "group": "basicos",
+    "requiresBench": true
+  }
+]

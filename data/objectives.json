@@ -1,0 +1,22 @@
+[
+  {
+    "id": "taladro",
+    "text": "Construí un taladro",
+    "hint": "B para construir · 1 Taladro"
+  },
+  {
+    "id": "lingote",
+    "text": "Fundí un lingote",
+    "hint": "Poné un horno junto al taladro"
+  },
+  {
+    "id": "noche",
+    "text": "Sobreviví una noche",
+    "hint": "Clic izquierdo para atacar"
+  },
+  {
+    "id": "jefe",
+    "text": "Derrotá al Devorador",
+    "hint": "Llega en la tercera noche"
+  }
+]
